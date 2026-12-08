@@ -7,10 +7,6 @@ Market research and a weekly-window morning market update from Motif's own data,
 
 No Motif model runs on your behalf: the connectors return data, and all reasoning and writing happen in your own Claude session.
 
-## Status: not yet released
-
-The news tools go live on the Motif Data connector with the next Motif Data and Motif News releases; until then this plugin is not installable outside Motif.
-
 ## Setup
 
 Set `MOTIF_DATA_API_KEY` to your Motif Data key in the environment Claude Code starts from, then load the plugin with `claude --plugin-dir <this folder>`.
