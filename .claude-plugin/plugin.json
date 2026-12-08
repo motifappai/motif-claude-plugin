@@ -1,0 +1,19 @@
+{
+  "name": "motif-markets",
+  "version": "0.1.0",
+  "description": "Market updates and research from Motif News and Motif Data: licensed news, filings, prices, macro and calendars. Your Claude does the writing.",
+  "author": {
+    "name": "Motif"
+  },
+  "keywords": [
+    "markets",
+    "finance",
+    "news",
+    "macro",
+    "asx",
+    "nzx"
+  ],
+  "license": "Apache-2.0",
+  "repository": "https://github.com/motifappai/motif-claude-plugin",
+  "homepage": "https://github.com/motifappai/motif-claude-plugin"
+}

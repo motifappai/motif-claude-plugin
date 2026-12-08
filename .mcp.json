@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "motif-data": {
+      "type": "http",
+      "url": "https://data-api.motifapp.ai/mcp",
+      "headers": { "X-API-KEY": "${MOTIF_DATA_API_KEY}" }
+    },
+    "motif-news": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/news-mcp/server.ts"],
+      "env": {
+        "MOTIF_NEWS_API_KEY": "${MOTIF_NEWS_API_KEY}",
+        "MOTIF_NEWS_API_URL": "${MOTIF_NEWS_API_URL}"
+      }
+    }
+  }
+}
