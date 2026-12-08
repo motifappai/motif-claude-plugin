@@ -8,17 +8,13 @@ Market research and a weekly-window morning market update from Motif's own data,
 
 No Motif model runs on your behalf: the connectors return data, and all reasoning and writing happen in your own Claude session.
 
-## Status: internal prototype
+## Status: not yet released
 
-The Motif News connector in `news-mcp/` runs locally and calls the Motif News API with Motif's own key, which returns full text for every publisher. It is a test harness for Motif staff only: never give its key to anyone outside Motif. Before release, the same filtering moves into a hosted Motif News MCP endpoint with per-user keys that reach only the filtered routes, and `.mcp.json` points at that endpoint.
+The Motif News connector is Motif's hosted endpoint, which returns only what Motif may pass on and never calls a model. Motif Data keys are not issued outside Motif yet.
 
-## Setup (Motif staff)
+## Setup
 
-Set `MOTIF_DATA_API_KEY`, `MOTIF_NEWS_API_KEY` and `MOTIF_NEWS_API_URL` in the environment Claude Code starts from, then load the plugin with `claude --plugin-dir <this folder>`. Node.js 24.18 or newer runs the Motif News connector.
-
-## Development
-
-`npm test` in `news-mcp/` checks that unlicensed publishers never return their headline, text or quoted passages, that Motif's summaries, claims and events copying eight or more consecutive words of the article are withheld, and that AWP articles carrying another agency's copyright are treated as unlicensed.
+Set `MOTIF_DATA_API_KEY` and `MOTIF_NEWS_MCP_KEY` (a Motif News key starting `mnp_`, which opens only this connector) in the environment Claude Code starts from, then load the plugin with `claude --plugin-dir <this folder>`.
 
 ## License
 
