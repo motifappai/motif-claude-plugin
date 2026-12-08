@@ -4,11 +4,6 @@
       "type": "http",
       "url": "https://data-api.motifapp.ai/mcp",
       "headers": { "X-API-KEY": "${MOTIF_DATA_API_KEY}" }
-    },
-    "motif-news": {
-      "type": "http",
-      "url": "https://news-mcp.motifapp.ai/mcp",
-      "headers": { "X-API-KEY": "${MOTIF_NEWS_MCP_KEY}" }
     }
   }
 }
