@@ -10,7 +10,7 @@ No Motif model runs on your behalf: the connectors return data, and all reasonin
 
 ## Status: not yet released
 
-The Motif News connector is Motif's hosted endpoint, which returns only what Motif may pass on and never calls a model. Motif Data keys are not issued outside Motif yet.
+The Motif News connector is Motif's hosted endpoint, which returns only what Motif may pass on and never calls a model. It goes live with the next Motif News release; until then this plugin is not installable outside Motif.
 
 ## Setup
 
