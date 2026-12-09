@@ -12,7 +12,7 @@ Regional section requested: $ARGUMENTS (none when empty).
 
 ## Research
 
-Run independent reads in parallel.
+Run independent reads in parallel. Use `kg_developments` over the past seven days alongside the news briefing to find important changes. For an ongoing story, use `kg_stories` to trace what led to this week’s development, and `kg_evidence` to check the claims you cite. Keep earlier context dated and use the latest development as the lead.
 
 1. **Stories.** Call `news_briefing` with `days: 7` and again with `days: 1`. With a regional section, also call it with `focus` set to that region (`au`, `nz`, `ch`). Threads are ranked by `weight` and `publicationCount`; a thread in both windows is still running.
 2. **Substance.** Pick the 12–15 threads that matter most for investors (size of the market move, number of publications, what it changes) plus any thread for a requested region. Call `news_claims` with the ids of their articles, up to 100 ids per call. Each article returns Motif's summary, its claims and dated events. Claims marked `forecast`, `opinion`, `allegation` or `proposal` are not facts: keep them attributed to `attributedTo` or the publisher. Licensed articles (AWP, X) also carry the quoted passages; other publishers never do.
