@@ -3,7 +3,9 @@
     "motif-data": {
       "type": "http",
       "url": "https://data-api.motifapp.ai/mcp",
-      "headers": { "X-API-KEY": "${MOTIF_DATA_API_KEY}" }
+      "headers": {
+        "X-API-KEY": "${user_config.api_key}"
+      }
     }
   }
 }
