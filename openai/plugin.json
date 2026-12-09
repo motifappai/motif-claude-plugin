@@ -32,6 +32,7 @@
         "websiteURL": "https://motifwealth.ai",
         "supportURL": "https://motifwealth.ai/support/",
         "privacyPolicyURL": "https://motifwealth.ai/privacy-policy/",
+        "termsOfServiceURL": "https://motifwealth.ai/terms-of-service/",
         "defaultPrompt": [
           "Write this week's market update.",
           "What did NVIDIA report last quarter, with sources?",
