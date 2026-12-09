@@ -9,7 +9,7 @@ No Motif model runs on your behalf: the connectors return data, and all reasonin
 
 ## Setup
 
-Set `MOTIF_DATA_API_KEY` to your Motif Data key in the environment Claude Code starts from, then install the plugin:
+Install the plugin; Claude Code asks for your Motif Data API key and stores it as a sensitive setting:
 
 ```
 /plugin install motif-markets --marketplace motifappai/motif-claude-plugin

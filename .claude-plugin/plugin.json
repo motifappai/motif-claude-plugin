@@ -1,6 +1,6 @@
 {
   "name": "motif-markets",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Market updates and research from Motif News and Motif Data: licensed news, filings, prices, macro and calendars. Your Claude does the writing.",
   "author": {
     "name": "Motif"
@@ -17,5 +17,13 @@
   "repository": "https://github.com/motifappai/motif-claude-plugin",
   "homepage": "https://github.com/motifappai/motif-claude-plugin",
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://motifwealth.ai/privacy-policy/"
+  "privacyPolicyUrl": "https://motifwealth.ai/privacy-policy/",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Motif Data API key",
+      "description": "Your Motif Data API key. Motif issues it; it is sent only to data-api.motifapp.ai.",
+      "sensitive": true
+    }
+  }
 }
