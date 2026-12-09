@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "motif-markets",
+  "version": "0.3.0",
+  "description": "Market updates and research from Motif News and Motif Data: licensed news, filings, prices, macro and calendars.",
+  "author": {
+    "name": "Motif",
+    "url": "https://motifwealth.ai"
+  },
+  "homepage": "https://github.com/motifappai/motif-claude-plugin",
+  "repository": "https://github.com/motifappai/motif-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "markets",
+    "finance",
+    "news",
+    "macro",
+    "asx",
+    "nzx"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Motif Markets",
+        "shortDescription": "Market news, filings and data",
+        "longDescription": "Motif Markets connects ChatGPT to Motif Data and Motif News. Read company filings and financials for every US-listed SEC filer and ASX, NZX and SIX listings, daily prices, macro series, central-bank and earnings calendars, and the week's market stories with Motif's summaries and claims. Every figure carries its source. The market-update skill writes a weekly morning note from that research. Full article text and quotes come only from sources Motif licenses for redistribution; other publishers appear as publisher, date and link. Read-only: the plugin never trades or moves money.",
+        "developerName": "Motif",
+        "category": "Finance",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://motifwealth.ai",
+        "supportURL": "https://motifwealth.ai/support/",
+        "privacyPolicyURL": "https://motifwealth.ai/privacy-policy/",
+        "termsOfServiceURL": "https://motifwealth.ai/terms-of-service/",
+        "defaultPrompt": [
+          "Write this week's market update.",
+          "What did NVIDIA report last quarter, with sources?",
+          "Market update with an Australia section."
+        ],
+        "brandColor": "#171717",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

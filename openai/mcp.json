@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "motif-data": {
+      "type": "streamable-http",
+      "url": "https://data-api.motifapp.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://data-api.motifapp.ai/oauth/authorize",
+            "tokenUrl": "https://data-api.motifapp.ai/oauth/token",
+            "registrationUrl": "https://data-api.motifapp.ai/oauth/register",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "data:read"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

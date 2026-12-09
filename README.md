@@ -24,3 +24,7 @@ The connector sends your requests and your Motif Data key to Motif. See Motif's 
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE). The license covers the files in this repository, not Motif's data or APIs, which are governed by the terms of your Motif API key.
+
+## ChatGPT and Codex
+
+`scripts/build-openai.sh` builds `dist/motif-markets-openai.zip` for OpenAI's plugin directory: `openai/plugin.json`, `openai/mcp.json`, the same skill and the icon. ChatGPT signs in to Motif Data with OAuth: the user enters their Motif Data API key on Motif's own sign-in page, and ChatGPT gets a read-only token for the MCP server, never the key.
