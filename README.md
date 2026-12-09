@@ -9,7 +9,17 @@ No Motif model runs on your behalf: the connectors return data, and all reasonin
 
 ## Setup
 
-Set `MOTIF_DATA_API_KEY` to your Motif Data key in the environment Claude Code starts from, then load the plugin with `claude --plugin-dir <this folder>`.
+Set `MOTIF_DATA_API_KEY` to your Motif Data key in the environment Claude Code starts from, then install the plugin:
+
+```
+/plugin install motif-markets --marketplace motifappai/motif-claude-plugin
+```
+
+To work on the plugin itself, load this folder with `claude --plugin-dir <this folder>`.
+
+## Privacy
+
+The connector sends your requests and your Motif Data key to Motif. See Motif's [privacy policy](https://motifwealth.ai/privacy-policy/).
 
 ## License
 

@@ -1,6 +1,6 @@
 {
   "name": "motif-markets",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Market updates and research from Motif News and Motif Data: licensed news, filings, prices, macro and calendars. Your Claude does the writing.",
   "author": {
     "name": "Motif"
@@ -15,5 +15,7 @@
   ],
   "license": "Apache-2.0",
   "repository": "https://github.com/motifappai/motif-claude-plugin",
-  "homepage": "https://github.com/motifappai/motif-claude-plugin"
+  "homepage": "https://github.com/motifappai/motif-claude-plugin",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://motifwealth.ai/privacy-policy/"
 }
