@@ -1,0 +1,14 @@
+{
+  "name": "motif",
+  "owner": {
+    "name": "Motif"
+  },
+  "description": "Motif's Claude plugins: market research and updates from Motif Data and Motif News.",
+  "plugins": [
+    {
+      "name": "motif-markets",
+      "source": "./",
+      "description": "Market updates and research from Motif News and Motif Data: licensed news, filings, prices, macro and calendars. Your Claude does the writing."
+    }
+  ]
+}
