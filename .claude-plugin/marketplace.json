@@ -8,7 +8,7 @@
     {
       "name": "motif-markets",
       "source": "./",
-      "description": "Market updates and research from Motif News and Motif Data: licensed news, filings, prices, macro and calendars. Your Claude does the writing."
+      "description": "Market updates and research with Motif’s global knowledge graph, Motif News and Motif Data."
     }
   ]
 }

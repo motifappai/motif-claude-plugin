@@ -1,7 +1,7 @@
 {
   "name": "motif-markets",
-  "version": "0.2.2",
-  "description": "Market updates and research from Motif News and Motif Data: licensed news, filings, prices, macro and calendars. Your Claude does the writing.",
+  "version": "0.3.1",
+  "description": "Market updates and research with Motif’s global knowledge graph, Motif News and Motif Data.",
   "author": {
     "name": "Motif"
   },

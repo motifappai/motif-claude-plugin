@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "motif-markets",
-  "version": "0.3.0",
-  "description": "Market updates and research from Motif News and Motif Data: licensed news, filings, prices, macro and calendars.",
+  "version": "0.3.1",
+  "description": "Market updates and research with Motif’s global knowledge graph, Motif News and Motif Data.",
   "author": {
     "name": "Motif",
     "url": "https://motifwealth.ai"
@@ -23,7 +23,7 @@
       "interface": {
         "displayName": "Motif Markets",
         "shortDescription": "Market news, filings and data",
-        "longDescription": "Motif Markets connects ChatGPT to Motif Data and Motif News. Read company filings and financials for every US-listed SEC filer and ASX, NZX and SIX listings, daily prices, macro series, central-bank and earnings calendars, and the week's market stories with Motif's summaries and claims. Every figure carries its source. The market-update skill writes a weekly morning note from that research. Full article text and quotes come only from sources Motif licenses for redistribution; other publishers appear as publisher, date and link. Read-only: the plugin never trades or moves money.",
+        "longDescription": "Research a company, asset or theme with Motif’s global knowledge graph, market news, company filings, prices, macro series and calendars. The research skill follows relationships, exposures and developments and checks the sources behind each claim. The market-update skill writes a weekly morning note. Cite figures with their source and period. Licensed AWP and X passages may be quoted. Other publishers appear through Motif’s claims with publisher, date and link.",
         "developerName": "Motif",
         "category": "Finance",
         "capabilities": [
@@ -34,9 +34,9 @@
         "privacyPolicyURL": "https://motifwealth.ai/privacy-policy/",
         "termsOfServiceURL": "https://motifwealth.ai/terms-of-service/",
         "defaultPrompt": [
-          "Write this week's market update.",
-          "What did NVIDIA report last quarter, with sources?",
-          "Market update with an Australia section."
+          "Write this week’s market update with sources.",
+          "Research what is driving NVIDIA’s recent results and trace the effects on its suppliers.",
+          "Which companies are exposed to higher oil prices, and what happened in similar episodes?"
         ],
         "brandColor": "#171717",
         "composerIcon": "./assets/icon.png",
